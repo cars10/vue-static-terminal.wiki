@@ -1,7 +1,7 @@
 * Default
 * Simple example
 
-Default 
+## Default 
 
 ```html
 <vue-static-terminal></vue-static-terminal>
@@ -11,7 +11,7 @@ Default
 export default {}
 ```
 
-More complex example
+## More complex example
 
 ```html
 <vue-static-terminal :header="terminal.header"
