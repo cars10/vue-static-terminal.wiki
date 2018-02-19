@@ -15,3 +15,9 @@ export default {
   }
 }
 ```
+
+## CSS
+
+Every part of the component can be easily customized via css. The following classes are set on the elements:
+
+// TODO
