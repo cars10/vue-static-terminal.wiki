@@ -7,7 +7,7 @@
 Codepen for this example: [vue-static-terminal - example 1 (default)](https://codepen.io/cars10/pen/gvvKML)
 
 ```html
-<vue-static-terminal></vue-static-terminal>
+<static-terminal></static-terminal>
 ```
 
 ```javascript
@@ -19,9 +19,9 @@ export default {}
 Codepen for this example: [vue-static-terminal - example 2 (simple)](https://codepen.io/cars10/pen/JppZNP)
 
 ```html
-<vue-static-terminal :header="terminal.header"
-                     :prompt="terminal.prompt"
-                     :commands="terminal.commands"></vue-static-terminal>
+<static-terminal :header="terminal.header"
+                 :prompt="terminal.prompt"
+                 :commands="terminal.commands"></static-terminal>
 ```
 ```javascript
 export default {
@@ -48,9 +48,9 @@ export default {
 Codepen for this example: [vue-static-terminal - example 3 (complex)](https://codepen.io/cars10/pen/mXXKBR)
 
 ```html
-<vue-static-terminal :header="terminal.header"
-                     :prompt="terminal.prompt"
-                     :commands="terminal.commands"></vue-static-terminal>
+<static-terminal :header="terminal.header"
+                 :prompt="terminal.prompt"
+                 :commands="terminal.commands"></static-terminal>
 ```
 ```javascript
 export default {
