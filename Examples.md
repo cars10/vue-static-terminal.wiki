@@ -3,7 +3,7 @@
 
 ## 1. Default
 
-Codepen for this example: [vue-static-terminal - example 1 (default) ](https://codepen.io/cars10/pen/gvvKML)
+Codepen for this example: [vue-static-terminal - example 1 (default)](https://codepen.io/cars10/pen/gvvKML)
 
 ```html
 <vue-static-terminal></vue-static-terminal>
@@ -14,6 +14,8 @@ export default {}
 ```
 
 ## 2. Simple
+
+Codepen for this example: [vue-static-terminal - example 2 (simple)](https://codepen.io/cars10/pen/JppZNP)
 
 ```html
 <vue-static-terminal :header="terminal.header"
@@ -29,7 +31,7 @@ export default {
           text: 'some Terminal',
           toolbar: '&#x2715;'
         },
-        prompt: '/ >',
+        prompt: '/>',
         commands: [
           {command: 'ls', result: 'file1 file2'},
           {command: 'whoami', result: 'root'}
