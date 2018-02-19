@@ -1,5 +1,5 @@
 1. Default
-2. Simple example
+2. Simple
 
 ## 1. Default
 
@@ -13,7 +13,7 @@ Codepen for this example: [vue-static-terminal - example 1 (default) ](https://c
 export default {}
 ```
 
-## 2. Simple example
+## 2. Simple
 
 ```html
 <vue-static-terminal :header="terminal.header"
